@@ -28,17 +28,17 @@
     </clipPath>
     <style>
       .photon {
-        animation: glide 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        animation: glide 9.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
       }
       .diamond-core {
         transform-box: fill-box;
         transform-origin: center;
-        animation: flare 5.6s ease-in-out infinite;
+        animation: flare 9.6s ease-in-out infinite;
       }
       .diamond-halo {
         transform-box: fill-box;
         transform-origin: center;
-        animation: haloPulse 5.6s ease-in-out infinite;
+        animation: haloPulse 9.6s ease-in-out infinite;
       }
       @keyframes glide {
         0%   { transform: translateX(-120px); opacity: 0; }
