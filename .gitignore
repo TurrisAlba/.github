@@ -1,0 +1,5 @@
+.preview/
+*.raw
+*.pal.png
+.DS_Store
+Thumbs.db

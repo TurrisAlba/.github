@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 32" width="888" height="32" role="img" aria-label="Phosphor divider">
+  <defs>
+    <filter id="glow-soft" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="2.6" result="b1"/>
+      <feGaussianBlur stdDeviation="6.5" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="track-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8aa3" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#7c8aa3" stop-opacity="0.42"/>
+      <stop offset="46%" stop-color="#8b9ab3" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#9aa8c0" stop-opacity="0.72"/>
+      <stop offset="54%" stop-color="#8b9ab3" stop-opacity="0.58"/>
+      <stop offset="86%" stop-color="#7c8aa3" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#7c8aa3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="photon-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#e8f0ff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="track-clip">
+      <rect x="28" y="0" width="832" height="32"/>
+    </clipPath>
+    <style>
+      .photon {
+        animation: glide 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      }
+      .diamond-core {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: flare 5.6s ease-in-out infinite;
+      }
+      .diamond-halo {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: haloPulse 5.6s ease-in-out infinite;
+      }
+      @keyframes glide {
+        0%   { transform: translateX(-120px); opacity: 0; }
+        8%   { opacity: 0.95; }
+        50%  { opacity: 1; }
+        92%  { opacity: 0.95; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      @keyframes flare {
+        0%, 38%, 62%, 100% { opacity: 0.62; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.26); }
+      }
+      @keyframes haloPulse {
+        0%, 36%, 64%, 100% { opacity: 0.14; transform: scale(0.9); }
+        50% { opacity: 0.65; transform: scale(1.55); }
+      }
+    </style>
+  </defs>
+
+  <!-- Minimal outer ticks (visible in both GitHub light & dark themes) -->
+  <g fill="#7c8aa3" opacity="0.62">
+    <rect x="14" y="15" width="6" height="2"/>
+    <rect x="16" y="13" width="2" height="6"/>
+    <rect x="868" y="15" width="6" height="2"/>
+    <rect x="870" y="13" width="2" height="6"/>
+  </g>
+
+  <!-- Dotted phosphor track (zero scanlines) -->
+  <line x1="28" y1="16" x2="860" y2="16" stroke="url(#track-fade)" stroke-width="1.5" stroke-dasharray="2 5"/>
+
+  <!-- Soft drifting white photon packet -->
+  <g clip-path="url(#track-clip)" filter="url(#glow-soft)">
+    <g class="photon">
+      <rect x="0" y="15" width="76" height="2" rx="1" fill="url(#photon-l)"/>
+      <rect x="74" y="14" width="4" height="4" rx="1" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- Flanking micro pips -->
+  <g fill="#8b9ab3" opacity="0.72">
+    <rect x="424" y="15" width="2.5" height="2.5"/>
+    <rect x="461.5" y="15" width="2.5" height="2.5"/>
+  </g>
+
+  <!-- Center sword-pommel diamond node (dark-backed jewel for crisp contrast in both themes) -->
+  <g filter="url(#glow-soft)">
+    <polygon class="diamond-halo" points="444,6 454,16 444,26 434,16" fill="none" stroke="#8b9ab3" stroke-width="1"/>
+    <polygon points="444,8.5 451.5,16 444,23.5 436.5,16" fill="#090c11" fill-opacity="0.90"/>
+    <polygon class="diamond-core" points="444,10.5 449.5,16 444,21.5 438.5,16" fill="#ffffff"/>
+    <polygon points="444,13.2 446.8,16 444,18.8 441.2,16" fill="#07090d"/>
+  </g>
+</svg>

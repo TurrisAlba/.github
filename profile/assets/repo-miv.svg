@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 148" width="888" height="148" role="img" aria-label="Featured Public Repository: TurrisAlba/mIV">
+  <defs>
+    <radialGradient id="card-bg" cx="12%" cy="50%" r="86%">
+      <stop offset="0%" stop-color="#131823"/>
+      <stop offset="52%" stop-color="#090c11"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="card-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e4ecfa" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#9aaac2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5d6b80" stop-opacity="0.11"/>
+    </linearGradient>
+    <linearGradient id="sweep-sheen" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#ffffff" stop-opacity="0.045"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.095"/>
+      <stop offset="54%" stop-color="#ffffff" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.4" result="b1"/>
+      <feGaussianBlur stdDeviation="6" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-sm" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="card-clip">
+      <rect x="0.75" y="0.75" width="886.5" height="146.5" rx="14"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+      }
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      .sheen { animation: sweep 7.5s ease-in-out infinite; }
+      .node-a { animation: helixA 3.2s ease-in-out infinite; }
+      .node-b { animation: helixB 3.2s ease-in-out infinite; }
+      .node-a2 { animation: helixA 3.2s ease-in-out infinite -0.8s; }
+      .node-b2 { animation: helixB 3.2s ease-in-out infinite -0.8s; }
+      .node-a3 { animation: helixA 3.2s ease-in-out infinite -1.6s; }
+      .node-b3 { animation: helixB 3.2s ease-in-out infinite -1.6s; }
+      .node-a4 { animation: helixA 3.2s ease-in-out infinite -2.4s; }
+      .node-b4 { animation: helixB 3.2s ease-in-out infinite -2.4s; }
+      .arrow { animation: nudge 2.6s ease-in-out infinite; }
+      @keyframes sweep {
+        0%, 20% { transform: translateX(-980px); }
+        68%, 100% { transform: translateX(980px); }
+      }
+      @keyframes helixA {
+        0%, 100% { transform: translateX(-11px); opacity: 1; }
+        50%      { transform: translateX(11px);  opacity: 0.42; }
+      }
+      @keyframes helixB {
+        0%, 100% { transform: translateX(11px);  opacity: 0.42; }
+        50%      { transform: translateX(-11px); opacity: 1; }
+      }
+      @keyframes nudge {
+        0%, 100% { transform: translate(0, 0); opacity: 0.85; }
+        50%      { transform: translate(2.5px, -2px); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="888" height="148" fill="url(#card-bg)"/>
+
+    <!-- Broad diagonal CRT optical sweep (no scanlines) -->
+    <rect class="sheen" x="0" y="-20" width="520" height="190" fill="url(#sweep-sheen)"/>
+
+    <!-- Subtle corner brackets -->
+    <g stroke="#dce6f5" stroke-opacity="0.40" stroke-width="1.4" fill="none">
+      <path d="M 16 24 L 16 14 L 26 14"/>
+      <path d="M 862 14 L 872 14 L 872 24"/>
+      <path d="M 16 124 L 16 134 L 26 134"/>
+      <path d="M 862 134 L 872 134 L 872 124"/>
+    </g>
+
+    <!-- Left miniature animated Endfield Anchor double-helix emblem box -->
+    <g transform="translate(36, 30)">
+      <rect width="74" height="88" rx="10" fill="#05070a" stroke="#dce6f5" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Diagonal tilted mini Anchor spire & concentric angelic white halo echoing hero-crt.gif -->
+      <g transform="translate(37, 44) rotate(-28)">
+        <!-- Stacked segmented obelisk axis -->
+        <rect x="-1" y="-36" width="2" height="24" fill="#ffffff" opacity="0.48"/>
+        <rect x="-1" y="-4" width="2" height="40" fill="#ffffff" opacity="0.40"/>
+        <polygon points="0,-24 4,-20 0,-16 -4,-20" fill="#ffffff" opacity="0.90" filter="url(#glow-sm)"/>
+        <!-- Concentric white phosphor halo ellipses -->
+        <ellipse cx="0" cy="-8" rx="22" ry="6.5" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-8" rx="28" ry="8.5" fill="none" stroke="#dce8ff" stroke-opacity="0.28" stroke-width="0.8" stroke-dasharray="14 6"/>
+        <!-- Blazing core singularity + hairline anamorphic flare -->
+        <line x1="-26" y1="-8" x2="26" y2="-8" stroke="#ffffff" stroke-opacity="0.72" stroke-width="0.8" filter="url(#glow-sm)"/>
+        <polygon points="0,-11 3,-8 0,-5 -3,-8" fill="#ffffff" filter="url(#glow)"/>
+        <!-- Live oscillating articulated double-helix nodes -->
+        <g filter="url(#glow)">
+          <rect class="node-a"  x="-2.5" y="1"  width="5" height="3.2" fill="#ffffff"/>
+          <rect class="node-b"  x="-2.5" y="1"  width="5" height="3.2" fill="#c9d7ed"/>
+          <rect class="node-a2" x="-2.5" y="11" width="5" height="3.2" fill="#ffffff"/>
+          <rect class="node-b2" x="-2.5" y="11" width="5" height="3.2" fill="#c9d7ed"/>
+          <rect class="node-a3" x="-2.5" y="21" width="4.5" height="3" fill="#ffffff"/>
+          <rect class="node-b3" x="-2.5" y="21" width="4.5" height="3" fill="#c9d7ed"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Center repository metadata (100% public & verified) -->
+    <g transform="translate(134, 34)">
+      <text x="0" y="10" class="mono" font-size="9.5" letter-spacing="2.2" fill="#7c8aa3">INDEX // 01  ·  PUBLIC REPOSITORY</text>
+
+      <!-- Repo title + clean monochrome phosphor badges -->
+      <text x="0" y="36" class="mono" font-size="21" font-weight="700" fill="#9aa8bf">TurrisAlba / <tspan fill="#ffffff" filter="url(#glow-sm)">mIV</tspan></text>
+
+      <g transform="translate(222, 20)">
+        <rect width="60" height="19" rx="4" fill="#ffffff" fill-opacity="0.06" stroke="#dce6f5" stroke-opacity="0.28" stroke-width="0.9"/>
+        <text x="30" y="13" class="mono" font-size="8.8" letter-spacing="1.2" fill="#e6eefb" text-anchor="middle">PUBLIC</text>
+      </g>
+      <g transform="translate(290, 20)">
+        <rect width="158" height="19" rx="4" fill="#ffffff" fill-opacity="0.03" stroke="#dce6f5" stroke-opacity="0.18" stroke-width="0.9"/>
+        <text x="79" y="13" class="mono" font-size="8.6" letter-spacing="0.9" fill="#a8b6cc" text-anchor="middle">FORK OF HANNESILL/M4</text>
+      </g>
+
+      <!-- Accurate description -->
+      <text x="0" y="62" class="sans" font-size="13" fill="#bac5d6">
+        Give AI agents clinical database access, research automation, and clinician-reviewed
+      </text>
+      <text x="0" y="80" class="sans" font-size="13" fill="#bac5d6">
+        domain knowledge for <tspan fill="#ffffff">MIMIC-IV</tspan>, <tspan fill="#ffffff">eICU</tspan>, and custom clinical datasets.
+      </text>
+
+      <!-- Subtle bottom stack indicators -->
+      <g transform="translate(0, 99)" class="mono" font-size="9.8" letter-spacing="1.2" fill="#8b99b0">
+        <polygon points="4,-6 8,-2 4,2 0,-2" fill="#ffffff" filter="url(#glow-sm)"/>
+        <text x="14" y="1" fill="#dbe5f5">PYTHON</text>
+        <text x="74" y="1" fill="#4f5b70">·</text>
+        <text x="89" y="1">MCP</text>
+        <text x="122" y="1" fill="#4f5b70">·</text>
+        <text x="137" y="1">MIMIC-IV</text>
+        <text x="206" y="1" fill="#4f5b70">·</text>
+        <text x="221" y="1">EICU</text>
+        <text x="260" y="1" fill="#4f5b70">·</text>
+        <text x="275" y="1">AGENT SKILLS</text>
+      </g>
+    </g>
+
+    <!-- Right minimal glowing action indicator -->
+    <g transform="translate(722, 53)">
+      <rect width="130" height="42" rx="8" fill="#ffffff" fill-opacity="0.055" stroke="#e4ecfa" stroke-opacity="0.34" stroke-width="1"/>
+      <text x="54" y="25" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#ffffff" text-anchor="middle" filter="url(#glow-sm)">EXPLORE</text>
+      <g class="arrow" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="square" filter="url(#glow-sm)">
+        <path d="M 98 25 L 107 16"/>
+        <path d="M 100 16 L 107 16 L 107 23"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="886.5" height="146.5" rx="14" fill="none" stroke="url(#card-rim)" stroke-width="1.2"/>
+</svg>
